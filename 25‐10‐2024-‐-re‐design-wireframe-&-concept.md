@@ -15,3 +15,7 @@ Als *ersten* Sketch habe ich folgendes gemacht, quasi so soll die Website direkt
 <img width="50%" alt="Bildschirmfoto 2024-10-25 um 14 56 32" src="https://github.com/user-attachments/assets/fac9eb8e-090d-4af7-b5fc-a61081e0684b">
 
 - Hier ist der Endstand des Wireframes auf Figma, und nächstes Mal wird fortgefahren.
+
+## Reflexion
+
+* Hier sieht man auch schon mein Konzept und wie es genau aufgebaut ist. Drei Elemente zu sehen oben, die in drei Spalten geteilt sind, dass war meine erste Idee.
