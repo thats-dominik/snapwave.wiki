@@ -8,7 +8,7 @@
 
 - **Rechtes Menü**: Ganz rechts befindet sich ein Navigationsmenü für **Reisen und Ausflüge**. Es fungiert als kleines Verzeichnis, in dem die neuesten Reisen aufgeführt werden, um einen schnellen Überblick zu geben. 
 - **Travel-Bereich**: Im Bereich *Travel* gibt es detailliertere Beschreibungen zu den Reisen. Kurze Einblicke stehen direkt zur Verfügung, und durch Anklicken eines Elements werden ausführlichere Details angezeigt.
-- **Linkes Menü**: Auf der linken Seite sind die **Highlights** zu finden, die besondere Erlebnisse, grosse Erfolge oder herausragende Reisen präsentieren. Diese Bereiche dienen dazu, besondere Momente hervorzuheben und in den Fokus zu stellen.
+- **Linkes Menü**: Auf der linken Seite sind die **Highlights** zu finden, die besondere Erlebnisse, grosse Erfolge oder herausragende Reisen präsentieren. Diese Bereiche dienen dazu, besondere Momente hervorzuheben und in den Fokus zu stellen. Auch werden kurze Videosegmente hinzugefügt, die etwa zum Beispiel mein Kameraequipment aufzeigt, bis auf wie die Bild-Bearbeitung erfolgt.
 
 ## Reflexion
 
