@@ -19,4 +19,4 @@ Diese Sidebar listet alle wichtigen Seiten des Wikis sortiert nach Datum. Klicke
 | 20-12-2024   | [Ausbesserung, Issue-Fixing und Bug-Fixing](https://github.com/thats-dominik/snapwave/wiki/N.-20%E2%80%9012%E2%80%902024-%E2%80%90-Ausbesserung,-Issue%E2%80%90Fixing-und-Bug%E2%80%90Fixing) |
 | 23-12-2024   | [Verbesserungen an der Navbar, Responsiveness und Mobile App-Optimierung](https://github.com/thats-dominik/snapwave/wiki/O.-23%E2%80%9012%E2%80%902024-%E2%80%90-Verbesserungen-an-der-Navbar,-Responsiveness-und-Mobile-App%E2%80%90Optimierung) |
 | 24-12-2024   | [Bugfixes, Lazy-Loading, Leaflet und Co.](https://github.com/thats-dominik/snapwave/wiki/P.-24%E2%80%9012%E2%80%902024-%E2%80%90-Bugfixes,-Lazy%E2%80%90Loading,-Leaflet-und-Co.) |
-| 25-12-2024   | [Leaflet Routen & Database Änderungen](https://github.com/thats-dominik/snapwave/wiki/Q.-Leaflet-Routen-&-Neue-Tabellenimplementierung-%22Highlights%22) |
+| 25-12-2024   | [Leaflet Routen & Database Änderungen](https://github.com/thats-dominik/snapwave/wiki/Q.-25%E2%80%9012%E2%80%902025-%E2%80%90-Leaflet-Routen-&-Neue-Tabellenimplementierung-%22Highlights%22) |
